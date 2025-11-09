@@ -11,6 +11,7 @@ import {
 } from 'recharts';
 import Preloader from '../components/Preloader';
 import toast from 'react-hot-toast';
+import { GrUpdate } from 'react-icons/gr';
 
 export default function Home() {
   const [data, setData] = useState([]);
@@ -79,11 +80,11 @@ export default function Home() {
     <div className="relative">
       <h1 className="mb-[50px] text-[30px]">Bitcoin exchange</h1>
       <button
-        className="cursor-pointer border rounded-[5px] mb-[50px]  p-[5px] transition-transform duration-300 hover:scale-110"
+        className="cursor-pointer border rounded-[5px] mb-[50px]  p-[5px] transition-transform duration-300 hover:scale-110 flex items-center gap-2.5"
         type="button"
         onClick={updateCourse}
       >
-        Update course
+        <GrUpdate /> Update course
       </button>
       {data && (
         <ResponsiveContainer width="100%" height={400}>
