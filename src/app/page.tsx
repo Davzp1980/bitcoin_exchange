@@ -80,7 +80,7 @@ export default function Home() {
     <div className="relative">
       <h1 className="mb-[50px] text-[30px]">Bitcoin exchange</h1>
       <button
-        className="cursor-pointer border rounded-[5px] mb-[50px]  p-[5px] transition-transform duration-300 hover:scale-110 flex items-center gap-2.5"
+        className="cursor-pointer border rounded-[5px] mb-[50px]  p-[5px] transition-transform duration-300 hover:scale-110 flex items-center gap-3"
         type="button"
         onClick={updateCourse}
       >
